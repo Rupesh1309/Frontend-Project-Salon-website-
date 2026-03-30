@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Glamour Studio</title>
+  <link rel="stylesheet" href="Salon.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Playfair+Display:wght@700;800&family=Outfit:wght@300;400;500;600;700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+<!-- ═══════════════════════════════════
+     NAVBAR
+════════════════════════════════════ -->
+<header class="site-navbar" id="siteNavbar">
+  <div class="site-navbar-container">
+    <a href="#home" class="site-navbar-logo">Glamour Studio</a>
+
+    <nav class="site-navbar-links" id="siteNavLinks">
+      <a href="#home"        class="site-nav-link">Home</a>
+      <a href="#services"    class="site-nav-link">Services</a>
+      <a href="#pricing"     class="site-nav-link">Pricing</a>
+      <a href="#appointment" class="site-nav-link">Contact</a>
+    </nav>
+
+    <a href="#appointment" class="site-nav-book">Book Now</a>
+
+    <button class="site-hamburger" id="siteHamburger" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+
+  <div class="site-mobile-menu" id="siteMobileMenu">
+    <a href="#home"        class="site-mob-link">Home</a>
+    <a href="#services"    class="site-mob-link">Services</a>
+    <a href="#pricing"     class="site-mob-link">Pricing</a>
+    <a href="#appointment" class="site-mob-link">Contact</a>
+    <a href="#appointment" class="site-mob-book">Book Now ✨</a>
+  </div>
+</header>
+
+<!-- ═══════════════════════════════════
+     HERO
+════════════════════════════════════ -->
+<section id="home" class="hero-section">
+  <div class="hero-inner">
+    <span class="trust-badge">&#128512; Trusted By 10,000+ Happy Clients</span>
+    <h1 class="hero-title">
+      Feel Your Most<br />
+      <span class="hero-title-accent">Beautiful Self</span><br />
+      Every Day
+    </h1>
+    <p class="hero-sub">Premium hair, skin, and nail services by experienced stylists.</p>
+    <p class="hero-sub">Walk in feeling ordinary, walk out feeling extraordinary.</p>
+    <a href="#appointment" class="hero-cta">Book Appointment</a>
+  </div>
+</section>
+
+<hr class="section-divider" />
+
+<!-- ═══════════════════════════════════
+     STATS
+════════════════════════════════════ -->
+<section class="stats-section">
+  <div class="stats-grid">
+    <div class="stat-card"><h2>10+</h2><p>Expert Stylists</p></div>
+    <div class="stat-card"><h2>10k+</h2><p>Happy Clients</p></div>
+    <div class="stat-card"><h2>5+</h2><p>Years of Experience</p></div>
+  </div>
+</section>
+
+<section id="services" class="services-section">
+  <div class="section-label-wrap">
+    <span class="section-label">What We Offer</span>
+  </div>
+  <h2 class="section-title">Our Popular Services</h2>
+  <p class="section-sub">From haircuts to bridal packages — we have everything to make you look and feel amazing.</p>
+
+  <div class="services-grid">
+    <div class="service-card">
+      <div class="service-icon">✂️</div>
+      <h5>Hair Styling</h5>
+      <p>Precision cuts, blowouts, and styling tailored to your face shape and personality.</p>
+      <span class="service-price">Starting from ₹100</span>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">🎨</div>
+      <h5>Hair Coloring</h5>
+      <p>Balayage, highlights, global colour — crafted with premium, gentle formulas.</p>
+      <span class="service-price">Starting from ₹500</span>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">🌿</div>
+      <h5>Scalp & Spa</h5>
+      <p>Deep conditioning, keratin therapy, and aromatherapy massage for hair health.</p>
+      <span class="service-price">Starting from ₹300</span>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">💅</div>
+      <h5>Nail Art & Care</h5>
+      <p>Gel nails, acrylics, manicures, pedicures, and creative nail art.</p>
+      <span class="service-price">Starting from ₹100</span>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">🌸</div>
+      <h5>Skin & Facials</h5>
+      <p>Cleansing facials, skin brightening, and targeted treatments for glowing skin.</p>
+      <span class="service-price">Starting from ₹300</span>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">👰</div>
+      <h5>Bridal Package</h5>
+      <p>Full bridal makeover — hair, makeup, skin prep, and trial sessions.</p>
+      <span class="service-price">Starting from ₹5000</span>
+    </div>
+  </div>
+</section>
+
+<section id="pricing" class="pricing-section">
+  <div class="pricing-header">
+    <span class="pricing-badge">Transparent Pricing</span>
+    <h2 class="pricing-title">No Hidden Charges</h2>
+    <p class="pricing-subtitle">Clear, honest pricing for all our services. What you see is what you pay.</p>
+  </div>
+  <div class="pricing-tabs" id="pricingTabs">
+    <button class="tab-btn active" data-tab="hair">Hair</button>
+    <button class="tab-btn" data-tab="colour">Colour</button>
+    <button class="tab-btn" data-tab="skin">Skin</button>
+    <button class="tab-btn" data-tab="nails">Nails</button>
+    <button class="tab-btn" data-tab="bridal">Bridal</button>
+  </div>
+  <div class="pricing-grid" id="pricingGrid"></div>
+</section>
+
+<section id="appointment" class="appt-section">
+
+  <div class="appt-progress">
+    <div class="progress-step active" data-step="1">
+      <div class="step-circle">1</div>
+      <span>Your Info</span>
+    </div>
+    <div class="progress-line"></div>
+    <div class="progress-step" data-step="2">
+      <div class="step-circle">2</div>
+      <span>Service</span>
+    </div>
+    <div class="progress-line"></div>
+    <div class="progress-step" data-step="3">
+      <div class="step-circle">3</div>
+      <span>Date &amp; Time</span>
+    </div>
+  </div>
+
+  <div class="appt-card">
+    <div class="appt-card-header">
+      <h2 class="appt-title">Book Your Appointment</h2>
+      <p class="appt-subtitle">Fill in the details below and we'll confirm your slot</p>
+    </div>
+
+    <div class="form-step active" id="step1">
+      <div class="input-wrap">
+        <input type="text" id="apptName" class="appt-input" placeholder="Your Name" autocomplete="off" />
+        <span class="input-check" id="nameCheck">&#10003;</span>
+      </div>
+      <div class="input-wrap">
+        <input type="email" id="apptEmail" class="appt-input" placeholder="Your Email" autocomplete="off" />
+        <span class="input-check" id="emailCheck">&#10003;</span>
+      </div>
+      <div class="phone-wrap">
+        <select class="appt-country-code" id="countryCode">
+          <option value="+91">+91 IN</option>
+          <option value="+1">+1 US</option>
+          <option value="+44">+44 UK</option>
+          <option value="+971">+971 UAE</option>
+          <option value="+61">+61 AU</option>
+        </select>
+        <input type="tel" id="apptPhone" class="appt-input appt-phone" placeholder="Phone Number" maxlength="10" />
+        <span class="input-check" id="phoneCheck">&#10003;</span>
+      </div>
+      <p class="field-error" id="nameError">Please enter your name (min 2 characters).</p>
+      <p class="field-error" id="emailError">Please enter a valid email address.</p>
+      <p class="field-error" id="phoneError">Please enter a valid 10-digit phone number.</p>
+      <button class="appt-btn-next" id="nextBtn1">Continue &rarr;</button>
+    </div>
+
+    <div class="form-step" id="step2">
+      <p class="step-heading">Choose a Category</p>
+      <div class="service-categories" id="serviceCategories">
+        <button class="cat-btn active" data-cat="hair">✂️ Hair</button>
+        <button class="cat-btn" data-cat="skin">🌿 Skin</button>
+        <button class="cat-btn" data-cat="nails">💅 Nails</button>
+        <button class="cat-btn" data-cat="bridal">👰 Bridal</button>
+      </div>
+      <p class="step-heading" style="margin-top:20px">Select Service</p>
+      <div class="svc-grid" id="serviceCards"></div>
+      <p class="step-heading" style="margin-top:20px">Preferred Stylist <span class="optional">(optional)</span></p>
+      <div class="stylist-cards">
+        <div class="stylist-card active" data-stylist="any"><div class="stylist-avatar">🎲</div><span>Any</span></div>
+        <div class="stylist-card" data-stylist="priya"><div class="stylist-avatar">👩</div><span>Priya</span></div>
+        <div class="stylist-card" data-stylist="ananya"><div class="stylist-avatar">👩</div><span>Ananya</span></div>
+        <div class="stylist-card" data-stylist="kavya"><div class="stylist-avatar">👩</div><span>Kavya</span></div>
+      </div>
+      <p class="field-error" id="svcError">Please select a service to continue.</p>
+      <div class="btn-row">
+        <button class="appt-btn-back" id="backBtn2">&larr; Back</button>
+        <button class="appt-btn-next" id="nextBtn2">Continue &rarr;</button>
+      </div>
+    </div>
+
+    <div class="form-step" id="step3">
+      <div class="input-wrap">
+        <input type="date" id="apptDate" class="appt-input" />
+      </div>
+      <p class="step-heading" style="margin-top:20px">Select Time Slot</p>
+      <div class="time-slots" id="timeSlots"></div>
+      <div class="input-wrap" style="margin-top:20px">
+        <textarea id="apptNote" class="appt-input appt-textarea" placeholder="Special Requests (optional)" rows="3"></textarea>
+      </div>
+      <p class="field-error" id="slotError">Please select a date and time slot.</p>
+      <div class="btn-row">
+        <button class="appt-btn-back" id="backBtn3">&larr; Back</button>
+        <button class="appt-btn-submit" id="submitBtn">
+          <span id="submitText">Book Appointment ✨</span>
+          <span id="submitLoader" style="display:none">Booking…</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="form-step success-step" id="stepSuccess">
+      <div class="success-circle">&#10003;</div>
+      <h3 class="success-title">Appointment Confirmed!</h3>
+      <p class="success-msg">We've sent a confirmation to <strong id="confirmEmail"></strong></p>
+      <div class="summary-box" id="summaryBox"></div>
+      <button class="appt-btn-next" onclick="resetForm()">Book Another &rarr;</button>
+    </div>
+  </div>
+</section>
+
+<footer class="footer" id="contact">
+  <div class="footer-container">
+    <div class="footer-brand">
+      <h2 class="footer-logo">Glamour Studio</h2>
+      <p class="footer-tagline">Your go-to destination for premium hair, skin, and nail services. We make you look and feel your best, every time.</p>
+      <div class="footer-socials">
+        <a href="#" class="social-btn" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+        </a>
+        <a href="#" class="social-btn" aria-label="Facebook">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+        </a>
+        <a href="#" class="social-btn" aria-label="WhatsApp">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4 class="footer-col-title">Services</h4>
+      <ul class="footer-links">
+        <li><a href="#services">✂️ Hair Styling</a></li>
+        <li><a href="#services">🎨 Hair Coloring</a></li>
+        <li><a href="#services">🌿 Scalp &amp; Spa</a></li>
+        <li><a href="#services">💅 Nail Art &amp; Care</a></li>
+        <li><a href="#services">🌸 Skin &amp; Facials</a></li>
+        <li><a href="#services">👰 Bridal Package</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4 class="footer-col-title">Salon Timings</h4>
+      <ul class="footer-timings">
+        <li><span class="day">Mon – Fri</span><span class="time open">10:00 AM – 7:00 PM</span></li>
+        <li><span class="day">Saturday</span><span class="time closed">Closed</span></li>
+        <li><span class="day">Sunday</span><span class="time open">9:00 AM – 10:00 PM</span></li>
+      </ul>
+      <div class="status-badge" id="salonStatus"></div>
+    </div>
+    <div class="footer-col">
+      <h4 class="footer-col-title">Contact Us</h4>
+      <ul class="footer-contact">
+        <li><span class="contact-icon">📍</span><span>Deoria, Uttar Pradesh</span></li>
+        <li><a href="tel:+911234567890"><span class="contact-icon">📞</span><span>+91 1234567890</span></a></li>
+        <li><a href="mailto:glamoursalon52@gmail.com"><span class="contact-icon">✉️</span><span>glamoursalon52@gmail.com</span></a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; <span id="footerYear"></span> Glamour Studio. All rights reserved.</p>
+    <div class="footer-bottom-links">
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms of Service</a>
+    </div>
+  </div>
+</footer>
+
+<script src="Salon.js"></script>
+</body>
+</html>
