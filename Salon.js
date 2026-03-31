@@ -57,7 +57,7 @@
   var pricingData = {
     hair: [
       { name: "Women's Haircut",   tag: "Popular", price: "₹499–₹799",     duration: "45 min",  featured: false },
-      { name: "Men's Haircut",     tag: null,      price: "₹299–₹499",     duration: "30 min",  featured: true  },
+      { name: "Men's Haircut",     tag: null,      price: "₹299–₹499",     duration: "30 min",  featured: false },
       { name: "Kids' Haircut",     tag: null,      price: "₹199–₹299",     duration: "20 min",  featured: false },
       { name: "Blowout & Style",   tag: "Popular", price: "₹699–₹999",     duration: "60 min",  featured: false },
       { name: "Hair Spa",          tag: null,      price: "₹799–₹1,299",   duration: "60 min",  featured: false },
@@ -67,27 +67,27 @@
     ],
     colour: [
       { name: "Global Colour",  tag: "Popular",  price: "₹1,499–₹2,499", duration: "90 min",  featured: false },
-      { name: "Highlights",     tag: null,       price: "₹1,999–₹3,499", duration: "2 hrs",   featured: true  },
+      { name: "Highlights",     tag: null,       price: "₹1,999–₹3,499", duration: "2 hrs",   featured: false },
       { name: "Balayage",       tag: "Trending", price: "₹2,999–₹5,999", duration: "3 hrs",   featured: false },
       { name: "Root Touch-Up",  tag: null,       price: "₹799–₹1,499",   duration: "60 min",  featured: false },
       { name: "Ombre",          tag: null,       price: "₹2,499–₹4,499", duration: "2.5 hrs", featured: false },
     ],
     skin: [
       { name: "Classic Facial", tag: "Popular", price: "₹799–₹1,299",   duration: "60 min", featured: false },
-      { name: "Deep Cleansing", tag: null,      price: "₹999–₹1,599",   duration: "75 min", featured: true  },
+      { name: "Deep Cleansing", tag: null,      price: "₹999–₹1,599",   duration: "75 min", featured: false },
       { name: "Anti-Ageing",    tag: "Premium", price: "₹1,999–₹3,499", duration: "90 min", featured: false },
       { name: "Tan Removal",    tag: null,      price: "₹699–₹999",     duration: "45 min", featured: false },
       { name: "Hydra Facial",   tag: "New",     price: "₹2,499–₹3,999", duration: "75 min", featured: false },
     ],
     nails: [
       { name: "Manicure",      tag: "Popular",  price: "₹399–₹699",     duration: "45 min", featured: false },
-      { name: "Pedicure",      tag: "Popular",  price: "₹499–₹799",     duration: "60 min", featured: true  },
+      { name: "Pedicure",      tag: "Popular",  price: "₹499–₹799",     duration: "60 min", featured: false },
       { name: "Gel Nails",     tag: null,       price: "₹799–₹1,299",   duration: "75 min", featured: false },
       { name: "Nail Art",      tag: "Trending", price: "₹199–₹599",     duration: "30 min", featured: false },
       { name: "Acrylic Nails", tag: null,       price: "₹1,299–₹2,499", duration: "90 min", featured: false },
     ],
     bridal: [
-      { name: "Bridal Makeup",      tag: "Premium", price: "₹8,999–₹14,999", duration: "3 hrs",  featured: true  },
+      { name: "Bridal Makeup",      tag: "Premium", price: "₹8,999–₹14,999", duration: "3 hrs",  featured: false },
       { name: "Pre-Bridal Package", tag: null,      price: "₹5,999–₹9,999",  duration: "4 hrs",  featured: false },
       { name: "Bridal Updo",        tag: null,      price: "₹1,499–₹2,499",  duration: "90 min", featured: false },
       { name: "Engagement Look",    tag: "Popular", price: "₹3,999–₹6,999",  duration: "2 hrs",  featured: false },
